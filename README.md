@@ -1,25 +1,43 @@
 # Ayhan Gurbangeldiyev
 
-AI Engineer at **Turkish Airlines Technology** · AI Engineering, Bahçeşehir University · Istanbul
+**AI Engineer**
 
-I build AI systems at the intersection of aviation operations and production LLM engineering — agentic pipelines, RAG-based retrieval, and MLOps infrastructure designed to run in real environments, not just notebooks.
+I build applied AI systems with a focus on LLM-based workflows, retrieval,
+and practical software engineering. I graduated with a B.Sc. in Artificial
+Intelligence Engineering from Bahçeşehir University and completed an AI
+Engineer internship at Turkish Airlines Technology in 2026, where I worked
+on conversational AI and related enterprise AI workflows.
 
----
+## Engineering focus
 
-## Projects
+- LLM applications, RAG, agent orchestration, and tool integration
+- Model evaluation across accuracy, latency, and cost
+- Privacy-conscious design, human review, APIs, and maintainable software
 
-**[ClinicalBridge](https://github.com/ayhan-gurbangeldiyev/clinicalbridge-capstone)**  
-Multi-agent LLM system for clinical decision support. Four agents — triage, EHR retrieval via RAG, anamnesis interpretation, synthesis — coordinate asynchronously to produce source-cited clinical briefs from remote monitoring alerts. Ships with an automated evaluation harness (8 metrics, 5 clinical scenarios) and a full prompt iteration portfolio (v1→v3 per agent).  
-`LangChain` `GPT-4o` `ChromaDB` `RAG` `Pydantic v2` `LangFuse` `Azure OpenAI`
+## Selected projects
 
-**[Predictive Maintenance MLOps](https://github.com/ayhan-gurbangeldiyev/ain-3009-mlflow-predictive-maintenance)**  
-Production MLOps pipeline for equipment failure prediction — experiment tracking, orchestration, and cloud deployment end to end.  
-`MLflow` `Apache Airflow` `Azure ML` `Docker` `Python`
+### VirtuAI — AI-Driven Virtual Persona Platform
 
----
+A team capstone exploring coordinated content planning and generation for a
+virtual persona. I worked on the service architecture and agent orchestration.
+The platform connects specialized agents to a shared knowledge base and
+content workflows; separating orchestration from shared context was a key
+design choice.
 
-Python · LangChain · LangGraph · LangFuse · MLflow · Docker · Azure
+[VirtuAI source code](https://github.com/ayhan-gurbangeldiyev/virtuai-capstone) ·
+[VirtuAI case study](https://ayhangurbangeldiyev.com/work/virtuai)
 
----
+### [ParkinsonAI — AI-Assisted Screening Prototype](https://ayhangurbangeldiyev.com/work/parkinsonai)
 
-*"Build the real thing, then make it cleaner."*
+A four-person academy project exploring an AI-assisted screening workflow.
+I contributed to the application and inference layers: a JavaScript frontend
+communicates with a FastAPI backend connected to a PyTorch model. Docker
+provides a consistent runtime. The team received a Jury Special Award.
+
+This educational prototype is not presented as a clinically validated
+diagnostic system.
+
+## Connect
+
+[Portfolio](https://ayhangurbangeldiyev.com/) ·
+[LinkedIn](https://www.linkedin.com/in/ayhan-gurbangeldiyev/)
