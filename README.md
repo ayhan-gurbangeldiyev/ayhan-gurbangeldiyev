@@ -16,6 +16,16 @@ on conversational AI and related enterprise AI workflows.
 
 ## Selected projects
 
+### [OpenRustDive](https://github.com/ayhan-gurbangeldiyev/openrustdive)
+
+I founded and maintain OpenRustDive, an open-source Rust project for Apple
+Silicon Macs. I’m exploring how a voice assistant can show a proposed change,
+let you cancel it and verify the result. The current developer prototype
+uses an offline sample task. Voice interaction is planned.
+
+[Project website](https://ayhan-gurbangeldiyev.github.io/openrustdive/) ·
+[Architecture and alpha checklist](https://github.com/ayhan-gurbangeldiyev/openrustdive/issues/11)
+
 ### VirtuAI — AI-Driven Virtual Persona Platform
 
 A team capstone exploring coordinated content planning and generation for a
