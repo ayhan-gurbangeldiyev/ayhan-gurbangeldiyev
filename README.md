@@ -1,6 +1,6 @@
 # Ayhan Gurbangeldiyev
 
-**Applied AI Engineer** · Istanbul, Türkiye · open to full-time AI engineering roles (on-site, hybrid or remote)
+**Applied AI Engineer** · Istanbul, Türkiye · open to full-time AI engineering roles
 
 I build applied AI systems: LLM applications, retrieval pipelines and AI agents, plus the APIs, evaluation and deployment around them. I'm especially interested in **agentic AI and how to make agents safe to run**: scoped permissions, human approval for consequential actions, and audit trails.
 
@@ -21,7 +21,7 @@ I build applied AI systems: LLM applications, retrieval pipelines and AI agents,
 ## Toolbox
 
 **AI/ML:** Python · PyTorch · LLMs · RAG · AI agents · Model Context Protocol · LLM evaluation · computer vision · OCR
-**Engineering:** FastAPI · Docker · GitHub Actions · PostgreSQL/pgvector · Rust (learning in public)
+**Engineering:** FastAPI · Docker · GitHub Actions · PostgreSQL/pgvector · Rust
 **Automation:** n8n · UiPath
 
 ## Writing
