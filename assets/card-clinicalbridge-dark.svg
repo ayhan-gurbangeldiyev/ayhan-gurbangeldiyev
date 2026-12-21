@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" role="img" aria-labelledby="t d">
+<title id="t">ClinicalBridge</title><desc id="d">Triage sends critical alerts straight to a clinician. Other alerts go to the health record and patient history agents in parallel, then to synthesis, which writes a cited brief.</desc>
+<style>.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7d8b9c"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d18a24"/></marker>
+<filter id="f" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.55"/></filter></defs>
+<rect x="1" y="1" width="818" height="468" rx="16" fill="#151b24" stroke="#2d3745" stroke-width="2" />
+<text x="40" y="66" class="s" font-size="36" font-weight="700" text-anchor="start" fill="#f0f3f7" letter-spacing="-.6">ClinicalBridge</text>
+<text x="40" y="103" class="s" font-size="24" font-weight="400" text-anchor="start" fill="#9ba7b6" >Four agents, one cited brief</text>
+<rect x="40" y="262" width="150" height="66" rx="10" fill="#212b38" stroke="#3c4959" stroke-width="2" /><text x="115.0" y="303.0" class="s" font-size="23" font-weight="600" text-anchor="middle" fill="#f0f3f7" >Triage</text>
+<path d="M115 262V179H277" fill="none" stroke="#d18a24" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#b)"/>
+<rect x="280" y="146" width="300" height="66" rx="10" fill="#33291a" stroke="#d18a24" stroke-width="3" /><text x="430.0" y="187.0" class="s" font-size="23" font-weight="600" text-anchor="middle" fill="#f0f3f7" >Escalate critical alert</text>
+<path d="M190 295H232V273H277" fill="none" stroke="#7d8b9c" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M190 295H232V377H277" fill="none" stroke="#7d8b9c" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="280" y="240" width="210" height="66" rx="10" fill="#212b38" stroke="#3c4959" stroke-width="2" /><text x="385.0" y="281.0" class="s" font-size="23" font-weight="600" text-anchor="middle" fill="#f0f3f7" >Health record</text>
+<rect x="280" y="344" width="210" height="66" rx="10" fill="#212b38" stroke="#3c4959" stroke-width="2" /><text x="385.0" y="385.0" class="s" font-size="23" font-weight="600" text-anchor="middle" fill="#f0f3f7" >Patient history</text>
+<path d="M490 273H530V322H567" fill="none" stroke="#7d8b9c" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M490 377H530V322H567" fill="none" stroke="#7d8b9c" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="570" y="289" width="210" height="66" rx="10" fill="#212b38" stroke="#3c4959" stroke-width="2" /><text x="675.0" y="330.0" class="s" font-size="23" font-weight="600" text-anchor="middle" fill="#f0f3f7" >Synthesis</text>
+<path d="M675 355V379" fill="none" stroke="#7d8b9c" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="570" y="382" width="210" height="60" rx="10" fill="#4f97d1" stroke="#4f97d1" stroke-width="2" /><text x="675.0" y="420.0" class="s" font-size="23" font-weight="600" text-anchor="middle" fill="#08131d" >Cited brief</text>
+</svg>

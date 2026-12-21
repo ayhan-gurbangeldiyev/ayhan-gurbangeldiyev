@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" role="img" aria-labelledby="t d">
+<title id="t">VirtuAI</title><desc id="d">Trend scout, planner and writer agents share one memory. Checks and a human review come before publishing.</desc>
+<style>.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#7a8796"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c27803"/></marker>
+<filter id="f" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.18"/></filter></defs>
+<rect x="1" y="1" width="818" height="468" rx="16" fill="#f4f6f9" stroke="#d8dfe7" stroke-width="2" />
+<text x="40" y="66" class="s" font-size="36" font-weight="700" text-anchor="start" fill="#16202c" letter-spacing="-.6">VirtuAI</text>
+<text x="40" y="103" class="s" font-size="24" font-weight="400" text-anchor="start" fill="#55616f" >From a trend to a reviewed post</text>
+<rect x="40" y="146" width="210" height="66" rx="10" fill="#ffffff" stroke="#bcc7d3" stroke-width="2" /><text x="145.0" y="187.0" class="s" font-size="23" font-weight="600" text-anchor="middle" fill="#16202c" >Trend scout</text>
+<path d="M250 179H302" fill="none" stroke="#7a8796" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="305" y="146" width="210" height="66" rx="10" fill="#ffffff" stroke="#bcc7d3" stroke-width="2" /><text x="410.0" y="187.0" class="s" font-size="23" font-weight="600" text-anchor="middle" fill="#16202c" >Planner</text>
+<path d="M515 179H567" fill="none" stroke="#7a8796" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="570" y="146" width="210" height="66" rx="10" fill="#ffffff" stroke="#bcc7d3" stroke-width="2" /><text x="675.0" y="187.0" class="s" font-size="23" font-weight="600" text-anchor="middle" fill="#16202c" >Writer</text>
+<rect x="40" y="248" width="740" height="54" rx="10" fill="none" stroke="#bcc7d3" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="410" y="283" class="s" font-size="22" font-weight="500" text-anchor="middle" fill="#55616f" >Shared memory and style examples</text>
+<path d="M410 248V215" fill="none" stroke="#7a8796" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M780 179H796V324H145V347" fill="none" stroke="#7a8796" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="40" y="350" width="210" height="66" rx="10" fill="#ffffff" stroke="#bcc7d3" stroke-width="2" /><text x="145.0" y="391.0" class="s" font-size="23" font-weight="600" text-anchor="middle" fill="#16202c" >Checks</text>
+<path d="M250 383H302" fill="none" stroke="#7a8796" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="305" y="350" width="210" height="66" rx="10" fill="#fdf1dc" stroke="#c27803" stroke-width="3" /><text x="410.0" y="391.0" class="s" font-size="23" font-weight="600" text-anchor="middle" fill="#16202c" >Your review</text>
+<path d="M515 383H567" fill="none" stroke="#7a8796" stroke-width="2.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="570" y="350" width="210" height="66" rx="10" fill="#2a78b8" stroke="#2a78b8" stroke-width="2" /><text x="675.0" y="391.0" class="s" font-size="23" font-weight="600" text-anchor="middle" fill="#ffffff" >Publish</text>
+</svg>
