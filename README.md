@@ -25,30 +25,32 @@ I'm an Applied AI Engineer in Istanbul. I turn language models into working soft
 
 ## Selected work
 
+Each card opens a page with the architecture, the tools and the limits of the project.
+
 <p align="center">
-  <a href="https://github.com/ayhan-gurbangeldiyev/virtuai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-virtuai-dark.svg"><img src="assets/card-virtuai-light.svg" width="410" alt="VirtuAI: trend scout, planner and writer agents, then checks, human review and publishing"></picture></a>
-  <a href="https://github.com/ayhan-gurbangeldiyev/clinicalbridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-clinicalbridge-dark.svg"><img src="assets/card-clinicalbridge-light.svg" width="410" alt="ClinicalBridge: triage, health record, patient history and synthesis agents produce a cited brief"></picture></a>
-  <a href="https://github.com/ayhan-gurbangeldiyev/mlflow-predictive-maintenance"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mlops-dark.svg"><img src="assets/card-mlops-light.svg" width="410" alt="Predictive maintenance: predicted failure rate climbs to 32 percent under simulated drift while the actual rate stays between 2 and 5 percent"></picture></a>
-  <a href="https://github.com/ayhan-gurbangeldiyev/openrustdive"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-openrustdive-dark.svg"><img src="assets/card-openrustdive-light.svg" width="410" alt="OpenRustDive: which agent actions can be allowed and which ask every time"></picture></a>
-  <a href="https://ayhangurbangeldiyev.com/work/parkinsonai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-parkinsonai-dark.svg"><img src="assets/card-parkinsonai-light.svg" width="410" alt="ParkinsonAI: a web interface calls FastAPI and a PyTorch model, packaged with Docker. Educational, not a diagnosis"></picture></a>
+  <a href="https://ayhan-gurbangeldiyev.github.io/virtuai/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-virtuai-dark.svg"><img src="assets/card-virtuai-light.svg" width="410" alt="VirtuAI: trend scout, planner and writer agents, then checks, human review and publishing"></picture></a>
+  <a href="https://ayhan-gurbangeldiyev.github.io/clinicalbridge/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-clinicalbridge-dark.svg"><img src="assets/card-clinicalbridge-light.svg" width="410" alt="ClinicalBridge: triage, health record, patient history and synthesis agents produce a cited brief"></picture></a>
+  <a href="https://ayhan-gurbangeldiyev.github.io/predictive-maintenance/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mlops-dark.svg"><img src="assets/card-mlops-light.svg" width="410" alt="Predictive maintenance: predicted failure rate climbs to 32 percent under simulated drift while the actual rate stays between 2 and 5 percent"></picture></a>
+  <a href="https://ayhan-gurbangeldiyev.github.io/openrustdive/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-openrustdive-dark.svg"><img src="assets/card-openrustdive-light.svg" width="410" alt="OpenRustDive: which agent actions can be allowed and which ask every time"></picture></a>
+  <a href="https://ayhan-gurbangeldiyev.github.io/parkinsonai/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-parkinsonai-dark.svg"><img src="assets/card-parkinsonai-light.svg" width="410" alt="ParkinsonAI: a web interface calls FastAPI and a PyTorch model, packaged with Docker. Educational, not a diagnosis"></picture></a>
 </p>
 
-- <img src="assets/icons/workflow.svg" height="16" align="absmiddle" alt=""> **[VirtuAI](https://github.com/ayhan-gurbangeldiyev/virtuai)** · agents that research trends, then plan, write and schedule content for a virtual persona. In a team of three, I designed the service architecture and built the agent orchestration with CrewAI and LangGraph. [Live page](https://ayhan-gurbangeldiyev.github.io/virtuai/) · [Case study](https://ayhangurbangeldiyev.com/work/virtuai)
-- <img src="assets/icons/pulse.svg" height="16" align="absmiddle" alt=""> **[ClinicalBridge](https://github.com/ayhan-gurbangeldiyev/clinicalbridge)** · four LangGraph agents turn a patient-monitoring alert into a brief with evidence citations. Critical alerts skip the summary and escalate at once. Team of three, simulated patient data only. [Live page](https://ayhan-gurbangeldiyev.github.io/clinicalbridge/)
-- <img src="assets/icons/graph.svg" height="16" align="absmiddle" alt=""> **[Predictive maintenance MLOps](https://github.com/ayhan-gurbangeldiyev/mlflow-predictive-maintenance)** · training, tuning, registry, Azure ML deployment and drift monitoring in one pipeline. The tuned model reached 0.970 ROC-AUC on the test set.
-- <img src="assets/icons/beaker.svg" height="16" align="absmiddle" alt=""> **[ParkinsonAI](https://ayhangurbangeldiyev.com/work/parkinsonai)** · a screening prototype with real-time PyTorch inference behind a FastAPI backend, built by a team of four. Jury Special Award among 128 teams. Educational, not clinically validated.
+- <img src="assets/icons/workflow.svg" height="16" align="absmiddle" alt=""> **[VirtuAI](https://github.com/ayhan-gurbangeldiyev/virtuai)** · agents that research trends, then plan, write and schedule content for a virtual persona. In a team of three, I designed the service architecture and built the agent orchestration with CrewAI and LangGraph. [How it works](https://ayhan-gurbangeldiyev.github.io/virtuai/) · [Case study](https://ayhangurbangeldiyev.com/work/virtuai)
+- <img src="assets/icons/pulse.svg" height="16" align="absmiddle" alt=""> **[ClinicalBridge](https://github.com/ayhan-gurbangeldiyev/clinicalbridge)** · four LangGraph agents turn a patient-monitoring alert into a brief with evidence citations. Critical alerts skip the summary and escalate at once. Team of three, simulated patient data only. [How it works](https://ayhan-gurbangeldiyev.github.io/clinicalbridge/)
+- <img src="assets/icons/graph.svg" height="16" align="absmiddle" alt=""> **[Predictive maintenance MLOps](https://github.com/ayhan-gurbangeldiyev/mlflow-predictive-maintenance)** · training, tuning, registry, Azure ML deployment and drift monitoring in one pipeline. The tuned model reached 0.970 ROC-AUC on the test set. [How it works](https://ayhan-gurbangeldiyev.github.io/predictive-maintenance/)
+- <img src="assets/icons/beaker.svg" height="16" align="absmiddle" alt=""> **[ParkinsonAI](https://ayhangurbangeldiyev.com/work/parkinsonai)** · a screening prototype with real-time PyTorch inference behind a FastAPI backend, built by a team of four. Jury Special Award among 128 teams. Educational, not clinically validated. [How it works](https://ayhan-gurbangeldiyev.github.io/parkinsonai/)
 - <img src="assets/icons/device-camera-video.svg" height="16" align="absmiddle" alt=""> **[Edge AI livestock monitoring](https://ayhangurbangeldiyev.com/work/edge-ai-livestock-monitoring)** · YOLOv8 and SAM2 count and track animals in live video on an NVIDIA Jetson Nano. I led the system design for this TÜBİTAK 2209-A research project.
 
 ## Currently building
 
-<img src="assets/icons/cpu.svg" height="16" align="absmiddle" alt=""> **[OpenRustDive](https://github.com/ayhan-gurbangeldiyev/openrustdive)** · an open-source voice and screen agent for Apple Silicon Macs, written in Rust. It is at an early stage with no release yet. The [first full agent loop](https://github.com/ayhan-gurbangeldiyev/openrustdive/pull/14) is in a draft pull request.
+<img src="assets/icons/cpu.svg" height="16" align="absmiddle" alt=""> **[OpenRustDive](https://github.com/ayhan-gurbangeldiyev/openrustdive)** · an open-source voice and screen agent for Apple Silicon Macs, written in Rust. I founded it and maintain it. It is at an early stage with no release yet. The [first full agent loop](https://github.com/ayhan-gurbangeldiyev/openrustdive/pull/14) is in a draft pull request.
 
 ## Writing
 
 - [Loop and Harness Engineering: The Work Around the Model](https://ayhangurbangeldiyev.medium.com/loop-and-harness-engineering-the-work-around-the-model-75bf5636582a) · why the code around a model matters more than the prompt
 - [Before Adding a Second Agent: What the Evidence Actually Shows](https://ayhan-gurbangeldiyev.github.io/writing/before-adding-a-second-agent/) · what research says about when multiple agents help
 
-More on [Medium](https://ayhangurbangeldiyev.medium.com/) and in my [engineering notes](https://ayhan-gurbangeldiyev.github.io/).
+More on [Medium](https://ayhangurbangeldiyev.medium.com/), [Substack](https://ayhangurbangeldiyev.substack.com/) and in my [engineering notes](https://ayhan-gurbangeldiyev.github.io/).
 
 ## Connect with me
 
@@ -57,6 +59,8 @@ LinkedIn is the best place to reach me about engineering roles or working togeth
 <p align="left">
   <a href="https://www.linkedin.com/in/ayhan-gurbangeldiyev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://x.com/ayhangurbangldv"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://ayhangurbangeldiyev.medium.com/"><img src="https://img.shields.io/badge/Medium-Read-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+  <a href="https://ayhangurbangeldiyev.substack.com/"><img src="https://img.shields.io/badge/Substack-Subscribe-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"></a>
   <a href="https://www.youtube.com/@ayhangurbangeldiyev"><img src="https://img.shields.io/badge/YouTube-Watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://ayhangurbangeldiyev.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-C97A0C?style=for-the-badge" alt="Portfolio"></a>
 </p>
