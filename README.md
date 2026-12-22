@@ -59,19 +59,14 @@ Each card opens a page with the architecture, the tools and the limits of the pr
 - [Loop and Harness Engineering: The Work Around the Model](https://ayhangurbangeldiyev.medium.com/loop-and-harness-engineering-the-work-around-the-model-75bf5636582a) · why the code around a model matters more than the prompt
 - [Before Adding a Second Agent: What the Evidence Actually Shows](https://ayhan-gurbangeldiyev.github.io/writing/before-adding-a-second-agent/) · what research says about when multiple agents help
 
-More on [Medium](https://ayhangurbangeldiyev.medium.com/), [Substack](https://ayhangurbangeldiyev.substack.com/) and in my [engineering notes](https://ayhan-gurbangeldiyev.github.io/).
+More on [Medium](https://ayhangurbangeldiyev.medium.com/) and in my [engineering notes](https://ayhan-gurbangeldiyev.github.io/).
 
 ## Connect with me
 
-LinkedIn is the best place to reach me about engineering roles or working together.
+For engineering roles or working together, message me on LinkedIn or write to [info@ayhangurbangeldiyev.com](mailto:info@ayhangurbangeldiyev.com).
 
 <p align="left">
   <a href="https://www.linkedin.com/in/ayhan-gurbangeldiyev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://x.com/ayhangurbangldv"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="https://ayhangurbangeldiyev.medium.com/"><img src="https://img.shields.io/badge/Medium-Read-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
-  <a href="https://ayhangurbangeldiyev.substack.com/"><img src="https://img.shields.io/badge/Substack-Subscribe-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack"></a>
-  <a href="https://www.youtube.com/@ayhangurbangeldiyev"><img src="https://img.shields.io/badge/YouTube-Watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://ayhangurbangeldiyev.com/"><img src="https://img.shields.io/badge/Portfolio-Visit-C97A0C?style=for-the-badge" alt="Portfolio"></a>
 </p>
-
-Also on [Hugging Face](https://huggingface.co/ayhan-gurbangeldiyev) and [Kaggle](https://www.kaggle.com/ayhangurbangeldiyev).
