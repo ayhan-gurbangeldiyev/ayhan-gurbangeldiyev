@@ -4,11 +4,13 @@
 
 # Hi, I'm Ayhan
 
-I'm an Applied AI Engineer in Istanbul. I turn language models into working software: agents that use tools, retrieval over real context, and models that are monitored after deployment.
+I'm an Applied AI Engineer in Istanbul. I build LLM agents that use tools, RAG systems that cite their sources, and ML pipelines that notice when a model drifts.
 
 Founder and lead maintainer of **[OpenRustDive](https://github.com/ayhan-gurbangeldiyev/openrustdive)**, an open-source Mac agent written in Rust.
 
 **Open to full-time AI engineering roles** · [LinkedIn](https://www.linkedin.com/in/ayhan-gurbangeldiyev/) · [Portfolio](https://ayhangurbangeldiyev.com/)
+
+**What I work with:** multi-agent orchestration · RAG and vector search · prompt evaluation · MCP · MLOps
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
@@ -59,7 +61,7 @@ Each card opens a page with the architecture, the tools and the limits of the pr
 - [Loop and Harness Engineering: The Work Around the Model](https://ayhangurbangeldiyev.medium.com/loop-and-harness-engineering-the-work-around-the-model-75bf5636582a) · why the code around a model matters more than the prompt
 - [Before Adding a Second Agent: What the Evidence Actually Shows](https://ayhan-gurbangeldiyev.github.io/writing/before-adding-a-second-agent/) · what research says about when multiple agents help
 
-More on [Medium](https://ayhangurbangeldiyev.medium.com/) and in my [engineering notes](https://ayhan-gurbangeldiyev.github.io/).
+More on [Medium](https://ayhangurbangeldiyev.medium.com/) and in my [engineering notes](https://ayhan-gurbangeldiyev.github.io/). Substack, X and the rest are on [one page](https://ayhan-gurbangeldiyev.github.io/follow/#channels).
 
 ## Connect with me
 
